@@ -103,4 +103,4 @@ npx tauri build --bundles nsis
 
 ## Version
 
-Current version: **`v1.3.2`** — Private source repository for personal development by [@4rika](https://github.com/4rika).
+Current version: **`v1.3.2`** — Built by [@4rika](https://github.com/4rika).
