@@ -101,6 +101,12 @@ npx tauri build --bundles nsis
 
 ---
 
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+---
+
 ## Version
 
 Current version: **`v1.3.2`** — Built by [@4rika](https://github.com/4rika).
